@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home - Pet Feeding Schedule Planner</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Pet Feeding Schedule Planner</h1>
+        <nav>
+            <ul>
+                <li><a href="index.html" class="active">Home</a></li>
+                <li><a href="pets.html">Pet Profiles</a></li>
+                <li><a href="schedule.html">Feeding Schedule</a></li>
+                <li><a href="tracker.html">Daily Tracker</a></li>
+                <li><a href="xml-backup.html">XML Data</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section>
+            <h2>Welcome to Your Daily Pet Care Dashboard</h2>
+            <p>Keep track of your pets' meal timings, portion quantities, and daily feeding status in one organized place.</p>
+            
+            <div class="flex-container" id="dashboardStats">
+                <div class="card">
+                    <h3>Total Registered Pets</h3>
+                    <p id="statPets">0 Pets</p>
+                </div>
+                <div class="card">
+                    <h3>Total Daily Meals</h3>
+                    <p id="statMeals">0 Meals</p>
+                </div>
+                <div class="card">
+                    <h3>Meals Completed Today</h3>
+                    <p id="statFed">0 / 0 Fed</p>
+                </div>
+            </div>
+        </section>
+
+        <section>
+            <h2>Quick Care Checklist</h2>
+            <ul>
+                <li>Refill fresh drinking water bowls every morning and evening.</li>
+                <li>Measure dry kibble and wet food portions according to pet weight.</li>
+                <li>Tick off completed meals in the Daily Tracker tab to avoid double feeding.</li>
+            </ul>
+            <br>
+            <a href="tracker.html"><button type="button">Go to Today's Tracker</button></a>
+        </section>
+    </main>
+
+    <footer>
+        <p>Web Technology Lab (34261107) | Pet Feeding Schedule Planner</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

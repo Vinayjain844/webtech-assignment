@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pet Profiles - Pet Feeding Schedule Planner</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Pet Feeding Schedule Planner</h1>
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="pets.html" class="active">Pet Profiles</a></li>
+                <li><a href="schedule.html">Feeding Schedule</a></li>
+                <li><a href="tracker.html">Daily Tracker</a></li>
+                <li><a href="xml-backup.html">XML Data</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section>
+            <h2>Add New Pet Profile</h2>
+            <form id="petForm" novalidate>
+                <div class="form-group">
+                    <label for="petName">Pet Name *</label>
+                    <input type="text" id="petName" placeholder="e.g., Bruno">
+                    <span class="error-msg" id="errPetName"></span>
+                </div>
+
+                <div class="form-group">
+                    <label for="petSpecies">Species *</label>
+                    <select id="petSpecies">
+                        <option value="">-- Select Species --</option>
+                        <option value="Dog">Dog</option>
+                        <option value="Cat">Cat</option>
+                        <option value="Bird">Bird</option>
+                        <option value="Rabbit">Rabbit</option>
+                    </select>
+                    <span class="error-msg" id="errPetSpecies"></span>
+                </div>
+
+                <div class="form-group">
+                    <label for="petBreed">Breed</label>
+                    <input type="text" id="petBreed" placeholder="e.g., Labrador">
+                </div>
+
+                <div class="form-group">
+                    <label for="petWeight">Weight (kg) *</label>
+                    <input type="number" id="petWeight" step="0.1" placeholder="e.g., 18.5">
+                    <span class="error-msg" id="errPetWeight"></span>
+                </div>
+
+                <div class="form-group">
+                    <label for="petNotes">Dietary / Allergy Notes</label>
+                    <textarea id="petNotes" rows="2" placeholder="e.g., No chicken treats"></textarea>
+                </div>
+
+                <button type="submit">Save Pet Profile</button>
+            </form>
+        </section>
+
+        <section>
+            <h2>My Registered Pets</h2>
+            <div class="flex-container" id="petListContainer"></div>
+        </section>
+    </main>
+
+    <footer>
+        <p>Web Technology Lab (34261107) | Pet Feeding Schedule Planner</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

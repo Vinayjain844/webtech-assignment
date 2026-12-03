@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>XML Data - Pet Feeding Schedule Planner</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Pet Feeding Schedule Planner</h1>
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="pets.html">Pet Profiles</a></li>
+                <li><a href="schedule.html">Feeding Schedule</a></li>
+                <li><a href="tracker.html">Daily Tracker</a></li>
+                <li><a href="xml-backup.html" class="active">XML Data</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section>
+            <h2>Structured XML Data Representation</h2>
+            <p>Below is the live well-formed XML generated from your current pet profiles and feeding schedule using JavaScript DOM serialization.</p>
+            <br>
+            <button type="button" id="refreshXmlBtn">Generate Live XML</button>
+            <button type="button" id="validateXmlBtn">Validate Well-Formed XML</button>
+            <p id="xmlStatusMsg" class="status-banner" style="margin-top: 12px;">Click "Validate Well-Formed XML" to verify XML syntax using DOMParser.</p>
+            <pre id="xmlOutputBox"></pre>
+        </section>
+    </main>
+
+    <footer>
+        <p>Web Technology Lab (34261107) | Pet Feeding Schedule Planner</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

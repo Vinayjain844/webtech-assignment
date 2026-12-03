@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<petFeedingPlanner>
+    <pets>
+        <pet id="P1">
+            <name>Bruno</name>
+            <species>Dog</species>
+            <breed>Labrador</breed>
+            <weight unit="kg">24.0</weight>
+            <notes>No sugary treats</notes>
+        </pet>
+        <pet id="P2">
+            <name>Mochi</name>
+            <species>Cat</species>
+            <breed>Persian</breed>
+            <weight unit="kg">4.2</weight>
+            <notes>Needs fresh water with every meal</notes>
+        </pet>
+    </pets>
+    <schedule>
+        <meal id="M1" petId="P1">
+            <label>Morning Breakfast</label>
+            <time>08:00</time>
+            <foodType>Dry Kibble</foodType>
+            <quantity unit="grams">200</quantity>
+            <fed>false</fed>
+        </meal>
+        <meal id="M2" petId="P2">
+            <label>Morning Wet Meal</label>
+            <time>08:30</time>
+            <foodType>Wet Food</foodType>
+            <quantity unit="grams">85</quantity>
+            <fed>false</fed>
+        </meal>
+        <meal id="M3" petId="P1">
+            <label>Evening Dinner</label>
+            <time>19:30</time>
+            <foodType>Home Cooked</foodType>
+            <quantity unit="grams">250</quantity>
+            <fed>false</fed>
+        </meal>
+    </schedule>
+</petFeedingPlanner>

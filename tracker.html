@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Daily Tracker - Pet Feeding Schedule Planner</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Pet Feeding Schedule Planner</h1>
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="pets.html">Pet Profiles</a></li>
+                <li><a href="schedule.html">Feeding Schedule</a></li>
+                <li><a href="tracker.html" class="active">Daily Tracker</a></li>
+                <li><a href="xml-backup.html">XML Data</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section>
+            <h2>Today's Feeding Checklist</h2>
+            <div class="status-banner" id="trackerSummary">Loading today's progress...</div>
+
+            <div class="flex-container" style="align-items: center; margin-bottom: 10px;">
+                <div>
+                    <label for="filterPetSelect">Filter by Pet: </label>
+                    <select id="filterPetSelect">
+                        <option value="ALL">All Pets</option>
+                    </select>
+                </div>
+                <button type="button" id="resetDayBtn">Reset All for Tomorrow</button>
+            </div>
+
+            <table>
+                <thead>
+                    <tr>
+                        <th>Time</th>
+                        <th>Pet</th>
+                        <th>Meal & Food</th>
+                        <th>Quantity</th>
+                        <th>Status</th>
+                        <th>Mark Fed</th>
+                    </tr>
+                </thead>
+                <tbody id="trackerTableBody"></tbody>
+            </table>
+        </section>
+    </main>
+
+    <footer>
+        <p>Web Technology Lab (34261107) | Pet Feeding Schedule Planner</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
